@@ -1,30 +1,23 @@
-# Hey, I'm Junior 👋
+Hey, I'm Junior 👋
 
-I build web apps and like experimenting with AI. Currently focused on full-stack development with Python and React.
+I'm focused on QA, API testing, and test automation with Python and pytest. I also build small apps with AI coding tools, which helps me understand how software breaks and how to test it.
 
-## What I'm Working On
+What I'm Working On
+WriteFlow is an AI writing platform with real-time feedback and writing-streak tracking.
 
-WriteFlow - An AI writing platform that helps people write better
+Built with AI assistance (Claude). I directed the build, then tested and validated the output.
 
-I built this to combine my interest in AI with practical writing tools. It has real-time coaching, tracks your writing streaks, and includes a community where writers can share their work.
+Stack: FastAPI, PostgreSQL, React, Tailwind CSS
+Features: WebSocket streaming of AI feedback, session-based accounts, analytics dashboard
+Testing: pytest tests for account and API endpoints, plus fallback behavior when the API is slow or rate-limited
 
-- Backend: FastAPI + PostgreSQL
-- Frontend: React + Tailwind CSS
-- Features: WebSocket for live feedback, JWT auth, analytics dashboard
+Testing & QA
+Languages: Python (pytest), SQL, JavaScript
+Testing: API testing, test automation, regression testing, bug reporting
+Tools: Git/GitHub, Docker, CI/CD, browser DevTools
 
-[Check it out →](https://github.com/agim-jr/writeflow)
+Learning Journey
+I'm building my QA skills by writing test suites for public APIs, practicing bug reports, and preparing for the ISTQB Foundation exam.
 
-## Tech I Use
-
-- Languages: Python, JavaScript
-- Backend: FastAPI, SQLAlchemy, PostgreSQL
-- Frontend: React, Tailwind CSS
-- Other: Git, WebSocket, REST APIs
-
-## Learning Journey
-
-Right now I'm diving deeper into system design and figuring out how to deploy apps to the cloud. Always down to learn something new.
-
-## Let's Connect
-
-Feel free to poke around my repos or reach out if you want to chat about projects!
+Let's Connect
+I'm open to QA Analyst and Software Tester roles. Feel free to look through my repos or message me.
